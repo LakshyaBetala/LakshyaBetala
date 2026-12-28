@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/github/followers/LakshyaBetala?style=flat-square&label=Followers&color=312E81" alt="GitHub followers" />
     <img src="https://img.shields.io/github/stars/LakshyaBetala?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&label=Stars&color=CA8A04" alt="GitHub stars" />
   </p>
-  <p><a href="#-proof-of-work">Proof of work</a> · <a href="#-selected-engineering-projects">Projects</a> · <a href="#-experience--milestones">Experience</a> · <a href="#-github-activity--the-work-behind-the-projects">GitHub activity</a></p>
+  <p><a href="#user-content--proof-of-work">Proof of work</a> · <a href="#user-content--selected-engineering-projects">Projects</a> · <a href="#user-content--experience--milestones">Experience</a> · <a href="#user-content--github-activity--the-work-behind-the-projects">GitHub activity</a></p>
 </div>
 
 ## ⚡ The quick snapshot
