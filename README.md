@@ -18,10 +18,11 @@
     <img src="https://img.shields.io/github/followers/LakshyaBetala?style=flat-square&label=Followers&color=312E81" alt="GitHub followers" />
     <img src="https://img.shields.io/github/stars/LakshyaBetala?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&label=Stars&color=CA8A04" alt="GitHub stars" />
   </p>
-  <p><a href="#-proof-of-work">Proof of work</a> · <a href="#-selected-engineering-projects">Projects</a> · <a href="#-experience--milestones">Experience</a> · <a href="#-github-activity">GitHub activity</a></p>
+  <p><a href="#-proof-of-work">Proof of work</a> · <a href="#-selected-engineering-projects">Projects</a> · <a href="#-experience--milestones">Experience</a> · <a href="#-github-activity--the-work-behind-the-projects">GitHub activity</a></p>
 </div>
 
-⚡ The quick snapshot
+## ⚡ The quick snapshot
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -45,7 +46,8 @@
   </tr>
 </table>
 
-🚀 Proof of work
+## 🚀 Proof of work
+
 These are the projects and products that best represent how I work: real users and workflows first, technology second.
 <table>
   <tr>
@@ -80,7 +82,8 @@ These are the projects and products that best represent how I work: real users a
   </tr>
 </table>
 
-🧪 Selected engineering projects
+## 🧪 Selected engineering projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -133,7 +136,6 @@ These are the projects and products that best represent how I work: real users a
 <details>
   <summary><b>🗂️ More projects — AI, data, automation, infrastructure, and product experiments</b></summary>
 
-
   AI / ML / data: AI Credit Detection · Dynamic Pricing MLOps · News Analyzer · VulnScan · Construct AI · Cerebro · Prism
 
   Products / client work: ASVA · DoItForMe · Kalanest · Upkem · Vasooli Bhai · WhatsApp Automation
@@ -143,23 +145,33 @@ These are the projects and products that best represent how I work: real users a
   More: Auto Lawyer · Find It Right · Nutri-Snap · DevTrails 2026 · 2D Game · Portfolio
 </details>
 
-💼 Experience & milestones
-Samsung R&D Institute India — Software Engineering Intern, AI/ML
+## 💼 Experience & milestones
+
+### Samsung R&D Institute India — Software Engineering Intern, AI/ML
+
 February 2025 – September 2025
 - Built AI pipelines to convert speech signals into respiratory-health metrics.
 - Benchmarked CNN, LSTM, and Transformer architectures.
 - Improved classification accuracy by 23 percentage points.
 - Reduced inference latency by 32% using ONNX Runtime and TensorRT.
-Founder — Almmatix
+
+### Founder — Almmatix
+
 Building software and AI-enabled workflows for clients, across dashboards, web systems, and business automation. Client and project work has included Supreme Petrochemicals (SPC), Upkar Pharma, Arihant, and Kalanest.
-Building — DoItForMe
+
+### Building — DoItForMe
+
 Helped take a student marketplace from idea to a product with reported 7,800 users and 1,500+ students on the Inner Circle waitlist.
-Selected learning milestones
+
+### Selected learning milestones
+
 - 9.60/10 CGPA at SRMIST.
 - 3× hackathon winner.
 - 284+ LeetCode problems solved.
 - Oracle certifications in GenAI and OCI.
-🧰 Tools I use
+
+## 🧰 Tools I use
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,react,nextjs,nodejs,fastapi,flask,postgres,supabase,sqlite,redis,docker,aws,linux,git,githubactions,tailwind,tensorflow,pytorch&perline=11" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Node.js, FastAPI, Flask, PostgreSQL, Supabase, SQLite, Redis, Docker, AWS, Linux, Git, GitHub Actions, Tailwind, TensorFlow, PyTorch" />
 </div>
@@ -173,7 +185,9 @@ Selected learning milestones
 - Frontend: React, Next.js, Tailwind CSS
 - Data: PostgreSQL, Supabase, Redis, SQLite
 - Cloud / DevOps: Docker, AWS, Linux, Jenkins, GitHub Actions, Vercel, Cloudflare</details>
-📈 GitHub activity — the work behind the projects
+
+## 📈 GitHub activity — the work behind the projects
+
 <div align="center">
   <a href="https://github.com/LakshyaBetala"><img src="https://github-stats-extended.vercel.app/api?username=LakshyaBetala&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" height="170" alt="GitHub profile stats" /></a>
   <a href="https://github.com/LakshyaBetala?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LakshyaBetala&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170" alt="Most used languages" /></a>
@@ -192,13 +206,16 @@ Live-card note: Stats and streak cards depend on third-party services, so they c
   <a href="https://github.com/LakshyaBetala">View native GitHub contribution calendar</a>
 </p>
 
-🧠 Engineering philosophy
+## 🧠 Engineering philosophy
+
 Don't start with the technology. Start with the pain.
 
 Understand the workflow. Find the bottleneck. Ship the smallest useful solution. Measure what changed. Iterate.
 
 I'm especially interested in applied AI that has to work in the real world—where latency, reliability, cost, usability, and messy data matter as much as model quality.
-🤝 Let's connect
+
+## 🤝 Let's connect
+
 <div align="center">
   <a href="https://www.linkedin.com/in/lakshya-betala/"><img src="https://img.shields.io/badge/LinkedIn-Lakshya%20Betala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/LakshyaBetala"><img src="https://img.shields.io/badge/GitHub-LakshyaBetala-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
